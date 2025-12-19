@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles2.css">
+</head>
+<body>
+    <form action="mesures.php" method="post" onsubmit="return test1()">
+        <fieldset>
+            <legend>Ajout des mesures:</legend>
+            Station : <select name="stas" id="stas">
+                <option value="">choisir une station</option>
+                <option value="60715">carthage</option>
+                <option value="60731">Enfidha-Aeroprt</option>
+                <option value="60780">El-Borma</option>
+            </select>
+            Saision : <select name="sais" id="sais">
+                <option value="">choisir une saision</option>
+                <option value="Hiver">Hiver</option>
+                <option value="Printemps">Printemps</option>
+                <option value="Ete">Ete</option>
+                <option value="Auomtne">Automne</option>
+            </select> <br>
+            Annee : <input type="radio" name="ann" id="ann" value="2025"> 2025 
+            <input type="radio" name="ann" id="ann" value="2026"> 2026 <br>
+            Temperature : <input name="temp" id="temp" type="number"> (C) 
+            Pluie : <input name="plui" id="plui" type="number">(mm) <br>
+
+             <input type="reset" value="annuler"> <input value="ajouter" type="submit"  >
+        </fieldset>
+       
+    </form>
+    <script src="controle.js"></script>
+</body>
+</html>
